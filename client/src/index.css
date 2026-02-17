@@ -1,0 +1,1279 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    cursor: pointer;
+    
+}
+
+
+/* SIDE BAR CSS STARTS */
+#SideNavbarCol2{
+    background-color: #151529;
+    color: #9e9eaf;
+    display: flex;
+    flex-direction: column;
+    padding: 22px;
+    gap: 30px;
+    height: 100vh;
+    position: sticky;
+    top: 0px;
+}
+#DropDownsParent{
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+#DropDownsParent:hover{
+    overflow-y: auto;
+    scrollbar-width: none;
+}
+#DropDownsParent li:hover{
+    color: white;
+    font-weight: 500;
+}
+#DropDownsParent p:hover{
+    color: white;
+    font-weight: 500;
+}
+#BrandName{
+    display: flex;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    
+}
+#BrandName h5{
+    letter-spacing: 3px;
+}
+#MenuDropDown{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+#MenuDropDown li:hover{
+    color: white;
+}
+
+#Menus ul{
+    list-style-type: none;
+}
+
+.dashboardCl{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-top: 15px;
+}
+.AppC1{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 10px; 
+}
+.LayoutC1{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-top: 10px; 
+}
+.Link
+{
+    transition: 1s;
+    color: #9e9eaf;
+    text-decoration: none;
+}
+.Link:hover{
+    color: white;
+}
+#Menus p:hover{
+    color: white;
+}
+
+#PagesDropDown{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.AutenticationC1{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-top: 20px;
+}
+.PagesC1{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-top: 20px;   
+}
+.LandingC1{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-top: 20px;     
+}
+#PagesDropDown li{
+    transition: 1s;
+}
+#PagesDropDown li:hover{
+    color: white;
+}
+#Pages p:hover{
+    color: white;
+}
+#ComponentDropDown{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.ComponentC1
+{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-top: 20px;  
+}
+.AdvanceUIC1{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-top: 20px;
+}
+.FormsC1{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-top: 20px; 
+}
+.TableC1{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-top: 20px; 
+}
+.ChartC1{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-top: 20px;  
+}
+.IconsC1{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-top: 20px;    
+}
+.Version{
+    background-color:#299cdb;
+    color:white;
+    font-weight: bold;
+    padding-top: 2px;
+    border-radius: 20px;
+    font-size: small;
+    padding-left:  8px;
+    padding-right: 8px;
+}
+.MapsC1{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-top: 20px; 
+}
+/* SIDE BAR CSS ENDS */
+/* SIDEBAR SM */
+#SideBarSm{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    /* height: 100vh; */
+    background-color: #151529;
+    /* position: sticky; */
+    /* top: 0px; */
+    overflow: visible !important;
+}
+#Icons27{
+    overflow-y: visible !important;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    align-items: center;
+}
+#Icons27:hover{
+    overflow-y: auto;
+    scrollbar-width: none;
+}
+#Icons27 i{
+    font-size: 22px;
+    color: #9e9eaf
+}
+#Icons27 i:hover{
+color: white;
+}
+
+/* DASHBOARD HOVER STARTS */
+.HoverEffectDashboard{
+    position: relative;
+}
+#DashboardHoverDiv{
+    display: none;
+    background-color: #151529;
+    border: solid 1px black;
+    padding: 20px;
+    position: absolute;
+    top: 0px;
+    z-index: 100;
+    left: 30px;
+}
+.HoverEffectDashboard:hover #DashboardHoverDiv{
+    display: flex;
+    flex-direction: column;
+}
+/* DASHBOARD HOVER ENDS */
+/* APPS HOVER STARTS */
+.HoverEffectApps{
+    position: relative;
+}
+#AppsHoverDiv{
+    display: none;
+    background-color: #151529;
+    border: solid 1px black;
+    padding: 20px;
+    position: absolute;
+    top: 0px;
+    z-index: 100;
+    left: 30px;
+    width: 170px;
+}
+.HoverEffectApps:hover #AppsHoverDiv{
+    display: flex;
+    flex-direction: column;
+}
+/* APPS HOVER ENDS */
+/* LAYOUTS CSS STARTS */
+.HoverEffectLayouts{
+    position: relative;
+}
+#LayoutsHoverDiv{
+    display: none;
+    background-color: #151529;
+    border: solid 1px black;
+    padding: 20px;
+    position: absolute;
+    top: 0px;
+    z-index: 100;
+    left: 30px;
+    width: 170px;
+}
+.HoverEffectLayouts:hover #LayoutsHoverDiv{
+    display: flex;
+    flex-direction: column;
+}
+/* LAYOUTS CSS ENDS */
+/* AUTENTICATION CSS STARTS */
+.HoverEffectAutentication{
+    position: relative;
+}
+#AutenticationHoverDiv{
+    display: none;
+    background-color: #151529;
+    border: solid 1px black;
+    padding: 20px;
+    position: absolute;
+    top: 0px;
+    z-index: 100;
+    left: 30px;
+    width: 170px;
+}
+.HoverEffectAutentication:hover #AutenticationHoverDiv{
+    display: flex;
+    flex-direction: column;
+}
+/* AUTENTICATION CSS ENDS */
+/* USER HOVER CSS STARTS */
+.HoverEffectUser{
+    position: relative;
+}
+#UserHoverDiv{
+    display: none;
+    background-color: #151529;
+    border: solid 1px black;
+    padding: 20px;
+    position: absolute;
+    top: 0px;
+    z-index: 100;
+    left: 30px;
+    width: 170px;
+}
+.HoverEffectUser:hover #UserHoverDiv{
+    display: flex;
+    flex-direction: column;
+}
+/* USER HOVER CSS ENDS */
+/* LANDING CSS STARTS */
+.HoverEffectLanding{
+    position: relative;
+}
+#LandingHoverDiv{
+    display: none;
+    background-color: #151529;
+    border: solid 1px black;
+    padding: 20px;
+    position: absolute;
+    top: 0px;
+    z-index: 100;
+    left: 30px;
+    width: 170px;
+}
+.HoverEffectLanding:hover #LandingHoverDiv{
+    display: flex;
+    flex-direction: column;
+}
+/* LANDING CSS ENDS */
+/* BASEUI CSS STARTS */
+.HoverEffectBaseUi{
+    position: relative;
+}
+#BaseUiHoverDiv{
+    display: none;
+    background-color: #151529;
+    border: solid 1px black;
+    padding: 20px;
+    position: absolute;
+    top: 0px;
+    z-index: 100;
+    left: 30px;
+    width: 170px;
+}
+.HoverEffectBaseUi:hover #BaseUiHoverDiv{
+    display: flex;
+    flex-direction: column;
+}
+/* BASEUI CSS ENDS */
+/* ADVANCE UI STARTS */
+.HoverEffectBAdvanceUi{
+    position: relative;
+}
+#AdvanceeUiHoverDiv{
+    display: none;
+    background-color: #151529;
+    border: solid 1px black;
+    padding: 20px;
+    position: absolute;
+    top: 0px;
+    z-index: 100;
+    left: 30px;
+    width: 170px;
+}
+.HoverEffectBAdvanceUi:hover #AdvanceeUiHoverDiv{
+    display: flex;
+    flex-direction: column;
+}
+/* ADVANCE UI ENDS */
+/* CHARTS CSS STARTS */
+.HoverEffectCharts{
+    position: relative;
+}
+#HoverEffectChartsUiHoverDiv{
+    display: none;
+    background-color: #151529;
+    border: solid 1px black;
+    padding: 20px;
+    position: absolute;
+    top: 0px;
+    z-index: 100;
+    left: 30px;
+    width: 170px;
+}
+.HoverEffectCharts:hover #HoverEffectChartsUiHoverDiv{
+    display: flex;
+    flex-direction: column;
+}
+/* CHARTS CSS ENDS */
+/* CHARTS CSS STARTS */
+.HoverEffectMaps{
+    position: relative;
+}
+#HoverEffectMaps{
+    display: none;
+    background-color: #151529;
+    border: solid 1px black;
+    padding: 20px;
+    position: absolute;
+    top: 0px;
+    z-index: 100;
+    left: 30px;
+    width: 170px;
+}
+.HoverEffectMaps:hover #HoverEffectMaps{
+    display: flex;
+    flex-direction: column;
+}
+/* CHARTS CSS ENDS */
+
+
+
+.LinkColmn{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+/* NAVBAR CSS STARTS */
+.NavbarColGrandParent{
+    background-color: #f2f2f7;
+}
+#BarIcon i{
+    margin: auto 0px;
+    font-size: 20px;
+}
+#RowFalse{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border: solid 1px white;
+    background-color: white;
+    box-shadow: 0px 0px 20px #f0e4e4;
+    z-index: 10;
+}
+#BarInput{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+#Input1{
+    width: 350px;
+}
+#Input1 input{
+    margin: auto 0px;
+    background-color: #f3f3f9;
+}
+#Icons2{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+#Icons2 i{
+    margin: auto  0px;
+    font-size: 20px;
+    color: #878a99;
+    height: 36px;
+    width:  36px;
+    /* border: solid 1px black; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+#Icons2 i:hover{
+    background-color: #e4e4f7;
+}
+#Profile{
+    display: flex;
+    gap: 18px;
+    align-items: center;
+}
+#NameFound p{
+    margin: auto 0px;
+}
+.Founder{
+    color: #9e9eaf;
+}
+#ImgHW{
+    height: 34px;
+    width:  34px;
+    /* border: solid 1px black; */
+    border-radius: 50%;
+}
+#ImgHW img{
+    height: 100%;
+    border-radius: 50%;
+}
+/* NAVBAR CSS ENDS */
+/* PAGE CSS STARTS */
+#TeamDiv1sec{
+    display: flex;
+    padding: 20px;
+    justify-content: space-between;
+    align-items: center;
+    border: solid 1px white;
+    background-color: white;
+    box-shadow: 0px 0px 20px #f0e4e4;
+}
+#TeamInput{
+width: 325px;
+}
+#AddmemSec{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+#AddmemSec i{
+    font-size: 20px;
+    margin: auto 0px;
+}
+#TeamCard{
+    position: relative;
+}
+#TeamCardBody{
+    display: flex;
+    flex-direction: column;
+    padding-top: 50px;
+}
+#ProfileImage{
+    height: 90px;
+    width:  90px;
+    border-radius: 50%;
+    /* border: solid 1px black; */
+    position: absolute;
+    left: 130px;
+    top: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #d3d3e4;
+}
+#ProfileImage img{
+    height: 100% !important;
+    border-radius: 50%;
+}
+.projectTaskParent{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 8px;
+}
+#ProjectsTaks{
+    /* background-color: red; */
+    width:190px;
+    height: 60px;
+    /* border: solid 1px black; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+
+#TeambgImage{
+    /* background-color: aqua; */
+    overflow: hidden;
+    position: relative;
+}
+#TeambgImage img{
+    height: 250px;
+}
+#TeambgImage::after{
+ content: "";
+  position: absolute;
+  inset: 0;
+  background: #787af88c;
+}
+#Addmembersform{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+#AddImage{
+    height: 100px;
+    width:  100px;
+    border-radius: 50%;
+}
+#AddImage img{
+    height: 100px;
+    width:  100px;
+    border-radius: 50%;
+    
+}
+#ImageParent{
+    position: relative;
+}
+#Uplaodimg2{
+    height: 25px;
+    width:  25px;
+    border-radius: 50%;
+    position: absolute;
+    top:   65px;
+    right: 195px;
+}
+#Uplaodimg2 img{
+    height: 100%;
+    width: 100%;
+    border-radius: 50%;
+}
+/* PAGE CSS ENDS */
+/* FOOTER CSS STARTS */
+#FooterParent{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    padding-top: 25px;
+    background-color: #cacad8;
+    color: black;
+}
+#CopyRight p{
+    margin: auto 0px;
+    font-style: italic;
+    font-family: "Roboto", sans-serif;
+    color: #5050e7;
+}
+#Developer h6{
+    font-family: "Roboto", sans-serif;
+    margin: auto 0px;
+    font-style: italic;
+    color: #5050e7;
+}
+/* FOOTER CSS ENDS */
+/* FAQS CSS STARTS */
+#FaqsGrandParent{
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    padding: 25px;
+    background-color: #e3f7ed;
+}
+#FaqsContactParent{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: center;
+}
+.FaqsContact1{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding-top:    8px;
+    padding-bottom: 8px;
+    padding-left:   12px;
+    padding-right:  12px;
+    border-radius: 22px;
+    background-color: #4b38b3;
+}
+.FaqsContact1 i,p{
+    margin: auto 0px;
+    color: white;
+}
+.FaqsContact1 i{
+    font-size: 18px;
+
+}
+.FaqsContact2{  
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding-top:    8px;
+    padding-bottom: 8px;
+    padding-left:   12px;
+    padding-right:  12px;
+    border-radius: 22px;
+    background-color: #299cdb;
+}
+.FaqsContact2 i,p{
+    margin: auto 0px;
+    color: white;
+}
+.FaqsContact2 i{
+    font-size: 18px;
+}
+#QuestionsPara{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+#QuestionsPara h2{
+    font-family: "Roboto", sans-serif;
+}
+#ColFasanw1{
+    /* border: solid 1px black; */
+}
+/* FAQS CSS ENDS */
+
+/* BREAD CUM */
+.TeamBraedCum{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: solid 1px #f0e4e4;
+    padding: 15px;
+    background-color: white;
+    box-shadow: 0px 0px 0px #f0e4e4;
+}
+.Breadcmcontent{
+    display: flex;
+    align-items: center;
+    margin: auto 0px;
+}
+
+/* BREADCUMS CSS ENDS */
+/* ANALYTICS CSS STARTS */
+#FreeTrailGrandParent{
+  
+}
+#FreeTrail{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff5da;
+    padding: 12px;
+}
+#FreeTrail p{
+    color: #d9a21d;
+}
+#UpgradeNow{
+    color: #d9a21d;
+    font-weight: bold;
+}
+#FreePlan{
+    background-color: white;
+    border: solid 1px white;
+    padding: 20px !important;
+}
+#FreePlan{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    
+}
+#Analysis{
+    /* border: solid 1px black; */
+}
+
+
+#AnalysisCol1{
+    border: solid 1px white;
+    padding: 20px;
+    width:  520px;
+    background-color: white;
+    position: relative;
+    transition: 1s;
+}
+#AnalysisCol1:hover{
+    transform: translateY(-10px);
+}
+#AnalysisCol2{
+    border: solid 1px white;
+    padding: 20px;
+    width: 520px;
+    background-color: white;
+    position: relative;
+    transition: 2s;
+}
+#AnalysisCol2:hover{
+    transform: translateY(-10px);
+}
+#AnalysisCol1 p{
+    color: black;
+}
+.percentage{
+    padding: 2px;
+    background-color: #cacee9;
+    color: green;
+    font-size: small;
+}
+#UserAnalysis{
+    /* border: solid 1px black; */
+    height: 50px;
+    width:  50px;
+    border-radius: 50%;
+    position:absolute;
+    top: 20px;
+    right: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #4b38b3;
+}
+#UserAnalysis i{
+    font-size: 23px;
+    color: white;
+}
+.Session{
+    background-color: #cacee9;
+    font-size: small;
+    padding: 2px;
+    padding-left: 5px;
+    padding-right: 5px;
+    color: red;
+}
+#SessionAnalysisIcon{
+    /* border: solid 1px black; */
+    height: 50px;
+    width:  50px;
+    border-radius: 50%;
+    position:absolute;
+    top: 20px;
+    right: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: orangered;
+}
+#SessionAnalysisIcon i{
+    font-size: 23px;
+    color: white;
+}
+#Row2Col1{
+    width: 520px;
+    background-color: white;
+    border: solid 1px white;
+    padding: 20px;
+    transition: 2s;
+    position: relative;
+}
+#Row2Col1:hover{
+    transform: translateY(-20px);
+}
+#RowCol2{
+    width: 520px;
+    background-color: white;
+    border: solid 1px white;
+    padding: 20px;
+    transition: 2s;
+    position: relative;
+}
+#RowCol2:hover{
+    transform: translateY(-20px);
+}
+#VisitTime{
+    height: 50px;
+    width:  50px;
+    border-radius: 50%;
+    position:absolute;
+    top: 20px;
+    right: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color:yellow;
+}
+#VisitTime i{
+    font-size: 23px;
+    color: white;
+}
+#BounceRate{
+    height: 50px;
+    width:  50px;
+    border-radius: 50%;
+    position:absolute;
+    top: 20px;
+    right: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: lightseagreen;
+}
+#BounceRate i{
+    font-size: 23px;
+    color: white;
+}
+#GraphCharts{
+   
+}
+#RowGraphCharts{
+   display: flex;
+   justify-content: space-between;
+}
+#Chart1{
+    background-color: white;
+    border: solid 1px white;
+    /* padding: 20px; */
+    width: 520px;
+}
+#Chart2{
+    background-color: white;
+    border: solid 1px white;
+    padding: 20px;
+    width: 520px;
+}
+#SessionByCounties{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: solid 1px #f1e3e3;
+}
+#Million p{
+    background-color: #e1ebfd;
+    padding: 3px;
+    border: solid 1px #e1ebfd;
+    margin: auto 0px;
+    font-size: small;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+#LiveUsers1div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:  10px;
+    /* background-color: aqua; */
+}
+#LiveUsers1div h6{
+    margin: auto 0px;
+}
+.BorderBottom{
+    border-bottom: solid 1px black;
+}
+#LiveUsers1div p{
+    padding-top:    3px;
+    padding-bottom: 3px;
+    padding-right: 6px;
+    padding-left:  6px;
+    background-color: #e4e1f4;
+    font-size: small;
+    margin: auto 0px;
+    border: solid 1px #e4e1f4;
+    color: #6656be;
+}
+#Table td{
+    font-size: small;
+}
+#PieChartParent{
+    display: flex;
+    justify-content: space-between;
+}
+.PiechartColmns{
+    width: 350px;
+    border: solid 1px white;
+    background-color: white;
+}
+#UserByDevicesDiv1{
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#UserByDevicesDiv1 h6{
+    margin: auto 0px;
+}
+
+.Desktop{
+   height: 15px;
+   width:  15px;
+   background-color: #d9a21d;
+   margin-top: 5px;
+}
+.Mobile{
+ height: 15px;
+   width:  15px;
+   background-color: blue;
+   margin-top: 5px;
+}
+.Tablet{
+   height: 15px;
+   width:  15px;
+   background-color: skyblue;
+   margin-top: 5px;
+}
+.DesktopPercentage{
+     color: green;
+    font-size: small;
+}
+.MobilePercentage{
+    color: red;
+    font-size: small;
+}
+.TabletPercentage{
+    color: red;
+    font-size: small;
+}
+#Referrals1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+}
+#Referrals1 h6{
+    margin: auto 0px;
+}
+#Referrals1 p{
+    padding-top:    3px;
+    padding-bottom: 3px;
+    padding-right: 6px;
+    padding-left:  6px;
+    background-color: #e4e1f4;
+    font-size: small;
+    margin: auto 0px;
+    border: solid 1px #e4e1f4;
+    color: #6656be;
+    transition: 1s;
+}
+#Referrals1 p:hover{
+    color: white;
+    background-color: #4b38b3;
+}
+#TotalRefferal{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+#RNumbers{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+#ReffColors{
+    
+    height: 20px;
+    
+}
+#ReffColors .progress{
+    height:100%
+}
+.Refcol1{
+    height: 15px;
+    width:  15px;
+    margin-top: 7px;
+}
+.RouteAnal{
+    color: #299cdb;
+    font-size: small;
+}
+#TotalPages{
+    display: flex;
+    align-items: center;
+    padding: 16px;
+}
+#TotalPages h6{
+    margin: auto 0px;
+}
+/* ANALYTICS CSS ENDS */
+/* JOBS APLLIED CSS STARTS */
+#JobsAppliedRow{
+    display: flex;
+    justify-content: space-between;
+}
+#JobDashboardCol{
+    border: solid 1px white;
+    background-color: white;
+    width: 500px;
+}
+.JobHistory{
+    padding: 12px;
+    display: flex;
+    align-items: center;
+}
+.JobHistory h6{
+    margin: auto 0px;
+}
+.JobApplcolor1{
+   height: 15px;
+   width:  15px;
+   
+   margin-top: 5px;
+}
+.SmallfontAppJob{
+    font-size: small;
+}
+#JobDashboardCo2{
+    border: solid 1px white;
+    background-color: white;
+    width: 500px;
+    overflow: auto;
+}
+#FeaturedCom1div{
+    display: flex;
+    justify-content: space-between;
+    padding: 8px;
+    align-items: center;
+}
+#TableParetCF{
+   overflow-x: auto; 
+}
+#FeaturedCom1div h6{
+    margin: auto 0px;
+}
+#FeaturedCom1div p{
+    margin: auto 0px;
+    background-color: #d2ccf0;
+    font-size: small;
+    padding-top:    2px;
+    padding-bottom: 2px;
+    padding-left:  8px;
+    padding-right: 8px;
+    border: solid 1px #d2ccf0;
+    color: #4b38b3;
+}
+.ComapanyImage{
+    height: 20px;
+    margin: auto 0px;
+}
+.SocialMediaFC{
+    display: flex;
+    gap: 2px;
+    align-items: center;
+    margin-top: 5px;
+}
+.SocialMediaFC i{
+    margin:  auto 0px;
+    font-size: small;
+}
+.FontSizesmall{
+    font-size: small;
+    margin-top: 5px;
+    
+}
+#InviteFrndsDiv1{
+    display: flex;
+    align-items: center;
+    gap:12px
+}
+#GiftIcon{
+    height:48px;
+    width: 48px;
+    background-color: #f5b1a5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    border: solid 1px #fbdad4;
+}
+#InvitefrndsContent{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.InviteFrndsParent{
+    background-color: #fbdad4;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    padding-right: 25px;
+    padding-left: 25px;
+    position: relative;
+}
+#InvitefrndsContent p{
+    color: black;
+    font-size: medium;
+}
+#InviteFrndsButton{
+   
+   display: flex;
+   justify-content: flex-end; 
+}
+#InviteFrndsButton button{
+   background-color: orangered;
+   color: white;
+   padding-top:   6px;
+   padding-bottom: 6px;
+   padding-right: 8px;
+   padding-left: 8px;
+   border: solid 1px orangered;
+   font-size: small;
+}
+#RecentApplicantsParentDiv1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    background-color: white;
+    border: solid 1px white;
+}
+#RecentApplicantsParentDiv1 h6{
+    margin: auto 0px;
+}
+#RecentApplicantsParentDiv1 p{
+    margin: auto 0px;
+    background-color: #299cdb;
+    padding-top:    5px ;
+    padding-bottom: 5px ;
+    padding-left:  8px ;
+    padding-right: 8px ;
+    font-size: small;
+}
+.SmallerRating{
+    font-size: smaller;
+}
+.FullTime{
+    background-color: #cacee9;
+    color: green;
+    padding-top:    2px;
+    padding-bottom: 2px;
+    padding-right: 5px;
+    padding-left:  5px;
+    font-size: small;
+    border-radius: 3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Freelancer{
+    background-color: #d2d2f1;
+    color: blue;
+    padding-top:    2px;
+    padding-bottom: 2px;
+    padding-right: 5px;
+    padding-left:  5px;
+    font-size: small;
+    border-radius: 3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#RecentApplicantsTable td{
+    font-size: small;
+    padding: 22px;
+}
+#RecentApplicantsTable th{
+    font-size: small;
+    padding: 20px;
+}
+.Headcolor{
+    background-color: #c8c1eb;
+    font-size: small;
+}
+.Parttime{
+    background-color: #f1c7c7;
+    color: red;
+    padding-top:    2px;
+    padding-bottom: 2px;
+    padding-right: 5px;
+    padding-left:  5px;
+    font-size: small;
+    border-radius: 3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#WorldMapParentDiv{
+    background-color: white;
+    border: solid 1px white;
+}
+#ViewLocationDiv1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+}
+#ViewLocationDiv1 h6{
+    margin: auto 0px;
+}
+#ViewLocationDiv1 p{
+    padding-top: 3px;
+    padding-bottom: 3px;
+    padding-left: 6px;
+    padding-right: 6px;
+    color:#4b38b3;
+    background-color: #a7a7e9;
+    font-size: small;
+    border: solid 1px #a7a7e9;
+    margin: auto 0px;
+}
+#WorldMap{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px;
+}
+#MapPercentageParent{
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+.PercentageMap{
+    display: flex;
+    justify-content: space-between;
+    color: black;
+    font-size: small;
+}
+/* JOBS APPLIED CSS ENDS */
